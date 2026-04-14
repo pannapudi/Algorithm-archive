@@ -47,7 +47,7 @@ name = "stable_mariage_problem"
 path = "./src/stable_mariage_problem.rs"
 
 [dependencies]
-rand = "0.7.0"
+rand = "0.9.3"
 num-complex = "0.2.0"
 num = "0.2.0"
 num-traits = "*"
